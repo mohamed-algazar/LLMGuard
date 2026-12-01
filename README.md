@@ -49,6 +49,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### 4b. Install the package in editable mode
+
+```bash
+pip install -e .
+```
+
 ### 5. Verify the installation
 
 ```bash
