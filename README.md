@@ -21,7 +21,7 @@ The classifier takes a customer support email as input and returns:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mohamed-algazar/LLMGuard.git
 cd LLMGuard
 ```
 
@@ -35,7 +35,7 @@ python -m venv .venv
 
 **Windows (PowerShell):**
 ```powershell
-.venv\Scripts\Activate.ps1
+.venv\Scripts\activate.bat
 ```
 
 **macOS / Linux:**
@@ -52,6 +52,6 @@ pip install -r requirements.txt
 ### 5. Verify the installation
 
 ```bash
-python --version
+python -c "import pydantic; print(pydantic.__version__)"
 pytest --version
 ```
